@@ -1,0 +1,9 @@
+{
+  "document_id": "BUS-LOAN-001",
+  "title": "Retail Digital Loan Overview",
+  "knowledge_class": "BusinessProduct",
+  "authority_level": 2,
+  "domain": ["RetailLoan"],
+  "mandatory": false
+}
+

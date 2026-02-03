@@ -1,0 +1,56 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments and local env files
+.env
+.env.*
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Chroma local index/persistence (ignore local DB/segments)
+/index/chroma/
+/index/chroma_test_persist/
+/index/chroma*/
+
+# SQLite database files
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Type/checker caches
+.mypy_cache/
+.pyre/
+
+# Other
+pip-wheel-metadata/
