@@ -1,0 +1,33 @@
+{
+  "decision": ["ALLOWED", "NOT_ALLOWED", "REQUIRES_REVIEW"],
+  "decision_summary": "string",
+
+  "blocking_constraints": [
+    {
+      "type": ["REGULATORY", "POLICY", "ARCHITECTURE"],
+      "document_id": "string",
+      "authority_level": "integer",
+      "description": "string"
+    }
+  ],
+
+  "supporting_evidence": [
+    {
+      "document_id": "string",
+      "authority_level": "integer",
+      "excerpt": "string"
+    }
+  ],
+
+  "assumptions": ["string"],
+
+  "missing_information": [
+    {
+      "required_for": ["Compliance", "Architecture", "Risk"],
+      "description": "string"
+    }
+  ],
+
+  "risk_notes": ["string"],
+  "confidence_level": ["HIGH", "MEDIUM", "LOW"]
+}
